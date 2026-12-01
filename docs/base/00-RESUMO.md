@@ -50,7 +50,7 @@ Estado em 18/11/2026. Formato chave-valor. Detalhe nos documentos 01 a 07.
 ## Instagram (@nexorconsultingit)
 - Só orgânico. Sem Facebook e sem Meta Ads (decisão do dono).
 - Estreia publicada em 18/11 (3 posts). Calendário: `marketing/instagram/calendario.json` até 18/12.
-- Agenda automática: feed às 11h22, Reels e stories às 18h52 (horário de Brasília). Religada em 24/11 com foco B2B.
+- Agenda automática: DESLIGADA em 01/12/2026 a pedido do dono ("parar todo o processo"). Só religar com ok dele.
 - Reels: 6 vídeos em `marketing/instagram/reels/`, mantendo a narração (sem trocar áudio).
 
 ## Vídeos
